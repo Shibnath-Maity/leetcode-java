@@ -47,6 +47,7 @@ This repository contains my accepted Java solutions to LeetCode problems. I'm so
 | [0268-missing-number](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0287-find-the-duplicate-number) |
+| [0303-range-sum-query-immutable](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0347-top-k-frequent-elements) |
 | [0502-ipo](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0502-ipo) |
 | [0503-next-greater-element-ii](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0503-next-greater-element-ii) |
@@ -195,6 +196,7 @@ This repository contains my accepted Java solutions to LeetCode problems. I'm so
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0238-product-of-array-except-self) |
+| [0303-range-sum-query-immutable](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0303-range-sum-query-immutable) |
 | [0525-contiguous-array](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0724-find-pivot-index) |
@@ -439,4 +441,8 @@ This repository contains my accepted Java solutions to LeetCode problems. I'm so
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0785-is-graph-bipartite) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->

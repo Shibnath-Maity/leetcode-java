@@ -138,6 +138,7 @@ This repository contains my accepted Java solutions to LeetCode problems. I'm so
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0002-add-two-numbers) |
+| [0009-palindrome-number](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0070-climbing-stairs) |

@@ -92,6 +92,7 @@ This repository contains my accepted Java solutions to LeetCode problems. I'm so
 | [0202-happy-number](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0383-ransom-note) |
@@ -154,6 +155,7 @@ This repository contains my accepted Java solutions to LeetCode problems. I'm so
 | [0056-merge-intervals](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0056-merge-intervals) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0451-sort-characters-by-frequency) |
@@ -216,6 +218,7 @@ This repository contains my accepted Java solutions to LeetCode problems. I'm so
 | [0131-palindrome-partitioning](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/Shibnath-Maity/leetcode-java/tree/master/0409-longest-palindrome) |
